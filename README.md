@@ -2,7 +2,7 @@
 
 Institutional attendance management dashboard built for **Techno India University, West Bengal** using **React 19**, **Redux Toolkit**, **Recharts**, and **Vitest**.
 
-- **Live Demo:** https://debanjan-ti.github.io/assignment-13-attendance-management/
+- **Deployment:** https://debanjan-ti.github.io/assignment-13-attendance-management/
 - **Repository:** https://github.com/debanjan-ti/assignment-13-attendance-management
 
 ## Features
