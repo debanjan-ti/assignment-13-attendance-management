@@ -1,0 +1,93 @@
+:root {
+  --tiu-navy: #0f2544;
+  --tiu-navy-deep: #09182e;
+  --tiu-slate: #1e3a5f;
+  --tiu-burgundy: #8c1d30;
+  --tiu-gold: #b8860b;
+  --tiu-gold-soft: #fdf8e8;
+
+  --bg-page: #f3f6fa;
+  --bg-card: #ffffff;
+  --bg-subtle: #f8fafc;
+  --border: #d8e0ea;
+  --border-strong: #b8c5d6;
+
+  --text-main: #101828;
+  --text-secondary: #344054;
+  --text-muted: #475467;
+
+  --status-p: #15803d;
+  --status-p-bg: #ecfdf3;
+  --status-p-bd: #86efac;
+
+  --status-a: #b42318;
+  --status-a-bg: #fef3f2;
+  --status-a-bd: #fca5a5;
+
+  --status-pl: #1d4ed8;
+  --status-pl-bg: #eff6ff;
+  --status-pl-bd: #93c5fd;
+
+  --status-e: #7e22ce;
+  --status-e-bg: #faf5ff;
+  --status-e-bd: #d8b4fe;
+
+  --status-late: #b45309;
+  --status-late-bg: #fffbeb;
+  --status-late-bd: #fcd34d;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(15, 37, 68, 0.06);
+  --shadow-md: 0 6px 20px rgba(15, 37, 68, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.9375rem;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--tiu-slate);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
